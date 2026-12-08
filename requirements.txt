@@ -1,0 +1,6 @@
+openai
+python-dotenv
+gradio
+requests
+beautifulsoup4
+langchain-openai
